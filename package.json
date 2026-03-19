@@ -1,0 +1,12 @@
+{
+  "name": "shufersal-shopper",
+  "version": "1.0.0",
+  "description": "Automated grocery shopping on Shufersal.co.il — search products, fill your cart, and checkout ready.",
+  "author": "Shay Gabison",
+  "license": "MIT",
+  "scripts": {
+    "shop": "python3 shufersal_shopper.py",
+    "clear": "python3 shufersal_shopper.py --clear",
+    "setup": "pip3 install playwright && python3 -m playwright install chromium"
+  }
+}
